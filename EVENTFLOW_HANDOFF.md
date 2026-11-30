@@ -39,7 +39,8 @@ OpenCode debe inspeccionar el repositorio, leer `docs/07-opencode.md` y proponer
 Para entender qué demuestra el proyecto sin leer todo el código, en este orden:
 
 1. `README.md` — el problema, la arquitectura y una tabla que enlaza cada afirmación con su test.
-2. `docs/adr/README.md` — las catorce decisiones, una línea cada una.
-3. `docs/performance/README.md` — los escenarios k6 y los resultados medidos, con lo que **no** prueban.
-4. `odd/tasks/` — una fase por documento: especificaciones, tareas, evidencia y decisiones tomadas.
-5. `EVENTFLOW_HANDOFF.md` (este archivo) — invariantes no negociables y reglas del agente.
+2. `docs/guides/` — cómo ejecutarlo, los contratos REST y el layout/convenciones del repositorio.
+3. `docs/adr/README.md` — las catorce decisiones, una línea cada una.
+4. `docs/performance/README.md` — los escenarios k6 y los resultados medidos, con lo que **no** prueban.
+5. `odd/tasks/` — una fase por documento: especificaciones, tareas, evidencia y decisiones tomadas.
+6. `EVENTFLOW_HANDOFF.md` (este archivo) — invariantes no negociables y reglas del agente.
