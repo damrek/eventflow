@@ -183,5 +183,5 @@ EventFlow is up.
 
   Logs          tail -f $DEV_DIR/*.log
   Stop          ./scripts/dev-down.sh
-  Seed data     see "Seed a demo event" in README.md
+  Seed data     see "Seed a demo event" in docs/guides/run.md
 EOF
